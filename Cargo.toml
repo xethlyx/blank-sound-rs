@@ -1,0 +1,8 @@
+[package]
+name = "blank-sound"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = { version = "0.16.0", features = [] }
+anyhow = { version = "1.0.100", features = [] }
