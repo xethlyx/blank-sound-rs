@@ -1,0 +1,1 @@
+A simple Rust program that occasionally plays a blank sound in the background. My new audio interface seems to play a popping sound once sound starts playing on Windows, so this tricks Windows into thinking sound is always playing. To install, build the application and go to `shell:startup` and drop it inside. Then, either double click the program or log out and log back in.
